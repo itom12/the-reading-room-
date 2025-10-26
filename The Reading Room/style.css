@@ -1,0 +1,400 @@
+/* ---------------- General Styles ---------------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #eef2f7;
+  color: #333;
+  scroll-behavior: smooth;
+}
+
+/* ---------------- Header ---------------- */
+.main-header {
+  background: linear-gradient(90deg, #002b80, #0055cc);
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  animation: slideDown 0.7s ease-in-out;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-80px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.logo-area {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  background: white;
+  border: 3px solid #fff;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.7);
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: rotate(10deg) scale(1.1);
+}
+
+.school-title h1 {
+  font-size: 24px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.school-title p {
+  font-size: 14px;
+  color: #d0e2ff;
+}
+
+/* ---------------- Navigation ---------------- */
+nav {
+  margin-top: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a.active {
+  background: white;
+  color: #003366;
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.4);
+}
+
+/* ---------------- Hero Section ---------------- */
+.hero {
+  background: linear-gradient(rgba(0, 51, 102, 0.6), rgba(0, 51, 102, 0.6)),
+    url('https://images.unsplash.com/photo-1519682337058-a94d519337bc?auto=format&fit=crop&w=1200&q=80')
+      no-repeat center/cover;
+  color: white;
+  text-align: center;
+  padding: 120px 20px;
+  animation: fadeIn 1s ease-in;
+}
+
+.hero-text h2 {
+  font-size: 30px;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.4);
+  animation: fadeInUp 1.2s ease-out;
+}
+
+.hero-text p {
+  max-width: 700px;
+  margin: 15px auto 0;
+  font-size: 17px;
+  opacity: 0.9;
+  animation: fadeInUp 1.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ---------------- Content Section ---------------- */
+.content {
+  background: white;
+  margin: 50px auto;
+  max-width: 900px;
+  padding: 45px;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeIn 1s ease;
+}
+
+.content:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.content h2,
+.content h3 {
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.content p,
+.content li {
+  line-height: 1.6;
+}
+
+/* ---------------- Book Gallery ---------------- */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.book-card {
+  background: #f9fafc;
+  border-radius: 12px;
+  padding: 15px;
+  width: 190px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.book-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 51, 102, 0.3);
+}
+
+.book-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
+
+.book-card img:hover {
+  transform: scale(1.08);
+}
+
+/* ---------------- Contact Form ---------------- */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.contact-form label {
+  font-weight: 600;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-family: inherit;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border: 1px solid #003366;
+  box-shadow: 0 0 6px rgba(0, 51, 102, 0.4);
+  outline: none;
+}
+
+.contact-form button {
+  background: linear-gradient(90deg, #003366, #0055cc);
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: linear-gradient(90deg, #0055cc, #003366);
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0, 51, 102, 0.4);
+}
+
+/* ---------------- Footer ---------------- */
+footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 14px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ---------------- Responsive Design ---------------- */
+@media (max-width: 700px) {
+  .logo-area {
+    flex-direction: column;
+  }
+
+  .content {
+    padding: 25px;
+  }
+
+  .book-card {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px 8px;
+  }
+}
+/* ---------------- Reviews Section ---------------- */
+.reviews h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.review-card {
+  background: #f9fafc;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: fadeInUp 1s ease;
+}
+
+.review-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 20px rgba(0,51,102,0.2);
+}
+
+.review-text {
+  font-style: italic;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.review-author {
+  font-weight: bold;
+  color: #003366;
+  margin-bottom: 5px;
+}
+
+.stars {
+  color: #ffcc00;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f3f7fb;
+}
+header {
+  background: #003366;
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+}
+.logo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+}
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+}
+nav a.active {
+  text-decoration: underline;
+}
+.hero {
+  background: linear-gradient(rgba(0, 51, 102, 0.7), rgba(0, 51, 102, 0.7)),
+              url('book7.jpg') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero span {
+  color: #ffcc00;
+}
+.btn {
+  background-color: #ffcc00;
+  color: #003366;
+  padding: 10px 20px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.featured-books, .books {
+  text-align: center;
+  padding: 40px 20px;
+}
+.book-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+.book-card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 200px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.book-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.book-card img {
+  width: 100%;
+  height: 250px;
+  border-radius: 10px 10px 0 0;
+  object-fit: cover;
+}
+.about-home {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #e9eff8;
+}
+footer {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}

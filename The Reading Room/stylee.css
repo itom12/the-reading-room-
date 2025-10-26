@@ -1,0 +1,257 @@
+/* =============================
+   THE READING ROOM - STYLE.CSS
+   ============================= */
+
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f4f7fb;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* -----------------------------
+   HEADER & NAVIGATION
+----------------------------- */
+header {
+  background-color: #0a4da6;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header h1 {
+  font-size: 1.8em;
+  letter-spacing: 1px;
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffe600;
+  border-bottom: 2px solid #ffe600;
+  padding-bottom: 2px;
+}
+
+/* -----------------------------
+   HERO SECTION
+----------------------------- */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to bottom right, #0a4da6, #1d73f3);
+  color: white;
+}
+
+.hero h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero h2 span {
+  color: #ffe600;
+}
+
+.hero p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #ffe600;
+  color: #0a4da6;
+  padding: 10px 25px;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #fff;
+  color: #0a4da6;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* -----------------------------
+   FEATURED BOOKS
+----------------------------- */
+.featured-books {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.featured-books h2 {
+  font-size: 2em;
+  color: #0a4da6;
+  margin-bottom: 30px;
+}
+
+.book-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+.book-card {
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  width: 200px;
+}
+
+.book-card:hover {
+  transform: translateY(-8px);
+}
+
+.book-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.book-card h3 {
+  font-size: 1.1em;
+  margin: 10px 0 5px;
+  color: #0a4da6;
+}
+
+.book-card p {
+  color: #555;
+  font-size: 0.9em;
+  margin-bottom: 10px;
+}
+
+/* -----------------------------
+   ABOUT SECTION
+----------------------------- */
+.about-home {
+  background-color: #ffffff;
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.about-home h2 {
+  font-size: 2em;
+  color: #0a4da6;
+  margin-bottom: 20px;
+}
+
+.about-home p {
+  max-width: 800px;
+  margin: auto;
+  color: #333;
+  font-size: 1.1em;
+}
+.stars {
+  color: #ffcc00;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+/* -----------------------------
+   FOOTER
+----------------------------- */
+footer {
+  background-color: #0a4da6;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+  margin-top: 40px;
+}
+
+/* -----------------------------
+   BOOKS PAGE
+----------------------------- */
+.books {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.books h2 {
+  font-size: 2em;
+  color: #0a4da6;
+  margin-bottom: 30px;
+}
+
+/* -----------------------------
+   ANIMATIONS
+----------------------------- */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s ease-out;
+}
+.slide-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 1s ease-in-out;
+}
+.fade-in.visible, .slide-up.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.zoom img {
+  transition: transform 0.3s ease;
+}
+.zoom img:hover {
+  transform: scale(1.1);
+}
+
+/* -----------------------------
+   RESPONSIVE DESIGN
+----------------------------- */
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+
+  .book-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+
+  .hero h2 {
+    font-size: 2em;
+  }
+
+  .hero p {
+    font-size: 1em;
+  }
+}
